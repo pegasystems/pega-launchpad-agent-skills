@@ -14,7 +14,7 @@ This repository offers two complementary helpers. They are separate and can be i
 
 | Helper | What it provides |
 | --- | --- |
-| **Launchpad agent skills** | A collection of task-specific instructions for AI coding assistants, covering Launchpad MCP, DX APIs, web embedding, custom functions, Custom UX components, custom React front ends, app videos, app home pages, and dynamic launchpad learning courses. Choose the skills relevant to your work. |
+| **Launchpad agent skills** | A collection of task-specific instructions for AI coding assistants, covering Launchpad MCP, DX APIs, web embedding, custom functions, Custom UX components, custom React front ends, app videos, app home pages, dynamic launchpad learning courses, and migrating existing applications to Launchpad. Choose the skills relevant to your work. |
 | **Launchpad UX Builder plugin** | A guided, end-to-end workflow for building Custom UX components: it discovers your app, recommends a component, generates a theme-aware preview, and helps build and publish it. It requires an MCP-capable assistant and Launchpad access with permission to publish Custom UX. |
 
 ### Launchpad agent skills
@@ -30,6 +30,16 @@ The standalone skills are reusable across supported AI coding tools. Browse the 
 - [Turning a Launchpad app into a video](docs/app-to-video.md)
 - [Turning a Launchpad app into a home page](docs/app-to-homepage.md)
 - [Generate a local web page to interactively learn about launchpad and your launchpad app](skills/launchpad-learning-course/SKILL.md)
+- [Migrating an existing application to Launchpad](skills/migrate-to-launchpad/README.md)
+
+#### Migrate an existing application to Launchpad
+
+The `migrate-to-launchpad` skill reads an existing application repository (any language or framework) plus screenshots of its screens, and produces the inputs to rebuild it on Launchpad:
+
+- **`blueprint.md`**: a Blueprint-ready description in business language (purpose, scope, Personas, Case Types with stages and steps, Data Objects, integrations, AI steps, glossary). Paste sections 1 and 2 into Blueprint and upload the file as a supporting asset.
+- **`app/` folder**: numbered build files for everything the Blueprint import does not create (data model refinements, access, integrations, business rules, GenAI Connectors, Agents, case lifecycle wiring, Views and portals, jobs, tests, release checklist). Each item has a ready-to-paste prompt for the Launchpad AI Assistant or an MCP-connected coding agent, or Studio steps, plus a build tracker, source inventory and traceability.
+
+The skill always asks for screenshots and also looks for them in the repository (for example `docs/screenshots`), then uses them to map each source screen to a Launchpad View, landing page or portal. Authentication and API exposure are excluded because Launchpad provides them. See the [skill guide](skills/migrate-to-launchpad/README.md) for how it works and the full output structure.
 
 ### Launchpad UX Builder plugin
 

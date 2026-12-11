@@ -44,6 +44,7 @@ Available skills:
 - `launchpad-ux-custom-components`
 - `launchpad-ux-custom-frontend`
 - `launchpad-webembed`
+- `migrate-to-launchpad`
 
 ### Install manually
 
