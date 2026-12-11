@@ -9,6 +9,8 @@ Reads an existing application repository (any language or framework) plus screen
 
 Authentication and API exposure are excluded, since Launchpad provides both. Every LLM call becomes a GenAI Connector or an Agent with Tools. Full instructions: [SKILL.md](SKILL.md).
 
+![App in Python and App in Launchpad](../../screenshots/migrate-before-after.png)
+
 ## How it works
 
 ```mermaid
